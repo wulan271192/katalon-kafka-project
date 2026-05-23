@@ -1,3 +1,9 @@
+dependencies {
+    implementation files('Drivers/kafka-clients-3.7.0.jar')
+    implementation files('Drivers/slf4j-api-2.0.12.jar')
+    implementation files('Drivers/slf4j-simple-2.0.12.jar')
+}
+
 plugins {
   id 'java'
   id "com.katalon.gradle-plugin" version "0.1.2"
